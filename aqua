@@ -1,0 +1,16 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "pathname"
+
+project_root = Pathname.new(__dir__).expand_path
+lib_dir      = project_root / "lib"
+
+$LOAD_PATH.unshift(lib_dir.to_s) unless $LOAD_PATH.include?(lib_dir.to_s)
+
+require "aqua/dto/config"
+require "aqua/core/registries/command_registry"
+require 'aqua/core/dispatcher'
+
+Aqua::Dispatcher.initialize
+exit(Aqua::Dispatcher.run)

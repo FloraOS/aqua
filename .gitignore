@@ -1,0 +1,31 @@
+# Ruby
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+
+# RDoc
+/doc/
+/rdoc/
+
+# Bundler
+/.bundle/
+/vendor/bundle
+/lib/bundler/man/
+
+# JetBrains IDEs (RubyMine, IntelliJ IDEA, etc.)
+.idea/
+
+# Project-specific
+aqua.xml
+
+# OS-specific
+.DS_Store
+Thumbs.db
