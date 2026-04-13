@@ -19,8 +19,12 @@ module Aqua
     end
 
     def self.run
-      CommandRegistry.fetch(@state.command).new.execute(@state)
+      CommandRegistry.fetch(@state.command).new.execute(@config, @state)
       0
+    end
+
+    class << self
+      attr_reader :config
     end
   end
 end

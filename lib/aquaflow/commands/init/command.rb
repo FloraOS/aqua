@@ -11,7 +11,7 @@ class InitCommand
     "init"
   end
 
-  def execute(state)
+  def execute(config, state)
     root_dir, fork_root_url = state.args
 
     if root_dir.nil? || fork_root_url.nil?
@@ -20,7 +20,8 @@ class InitCommand
 
     config = Aqua::Config.new(
       root_dir: root_dir,
-      fork_root_url: fork_root_url
+      fork_root_url: fork_root_url,
+      aqua_modules: config.aqua_modules,
     )
     config.save!(root_dir)
 
